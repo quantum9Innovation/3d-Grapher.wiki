@@ -9,7 +9,7 @@ Below are instructions for getting started with surface_grapher.js:
 
 1. Copy the code and insert onto a new HTML document *<sup>1</sup>
 2. Modify `x_Ra` and `y_Ra` (the domain of your viewport) *<sup>2</sup>
-3. Change `rotationSpeed`, and add a `refresh` function to refresh the screen
+3. Change `rotationSpeed`, and add a background inside the refresh function
 4. If you're up for it ... *<sup>3</sup>
 5. Call `graph(f, steps, c1, c2)` and pass in your function _f_, the resolution of the surface *<sup>4</sup>, and two alternating colors *<sup>5</sup>
 6. You're all set up and good to go! *<sup>6</sup>
