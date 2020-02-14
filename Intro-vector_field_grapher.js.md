@@ -9,7 +9,7 @@ Below are instructions for getting started with vector_field_grapher.js:
 
 1. Copy the code and insert onto a new HTML document *<sup>1</sup>
 2. Modify `x_Ra`, `y_Ra`, `z_Ra` (the domain of your viewport) *<sup>2</sup>
-3. Change `rotationSpeed`*<sup>3</sup>, and add a `refresh` function to refresh the screen
+3. Change `rotationSpeed`*<sup>3</sup>
 4. If you're up for it ... *<sup>4</sup>
 5. Call `graph(f)` and pass in your function _f_
 6. You're all set up and good to go! *<sup>5</sup>
